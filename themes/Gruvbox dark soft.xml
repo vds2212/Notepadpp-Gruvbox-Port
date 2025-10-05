@@ -68,19 +68,19 @@ Description:
             <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="TYPE WORD" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1">endfunction endif</WordsStyle>
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHARACTER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="VERBATIM" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="REGEX" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="ada" desc="ADA" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -96,9 +96,9 @@ Description:
         </LexerType>
         <LexerType name="asn1" desc="ASN.1" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIERS" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="DOUBLE QUOTED STRING" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="3" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMERIC OID DEFINITION" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="NON OID NUMBERS" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORDS" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1" />
@@ -109,10 +109,10 @@ Description:
         </LexerType>
         <LexerType name="asp" desc="asp" ext="asp">
             <WordsStyle name="DEFAULT" styleID="81" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENTLINE" styleID="82" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENTLINE" styleID="82" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="83" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">var</WordsStyle>
             <WordsStyle name="WORD" styleID="84" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">import</WordsStyle>
-            <WordsStyle name="STRING" styleID="85" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">import</WordsStyle>
+            <WordsStyle name="STRING" styleID="85" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">import</WordsStyle>
             <WordsStyle name="IDENTIFIER" styleID="86" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="ASPSYMBOL" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="SCRIPTTYPE" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -135,13 +135,13 @@ Description:
         </LexerType>
         <LexerType name="autoit" desc="autoIt" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">ContentScroller</WordsStyle>
-            <WordsStyle name="COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">ContentScroller</WordsStyle>
+            <WordsStyle name="COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="FUNCTION" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2">onMotionChanged onMotionFinished Tween ImagesStrip ContentScroller mx transitions easing Sprite Point MouseEvent Event BitmapData Timer TimerEvent addEventListener event x y height width</WordsStyle>
             <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">if else for while</WordsStyle>
             <WordsStyle name="MACRO" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1">bool long int char</WordsStyle>
-            <WordsStyle name="STRING" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="7" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="VARIABLE" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="2" fontSize="" />
             <WordsStyle name="SENT" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type2" />
@@ -153,14 +153,14 @@ Description:
         <LexerType name="avs" desc="AviSynth" ext="">
             <WordsStyle name="DEFAULT" styleID="32" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="WHITE SPACE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT: /* */" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT: [* *]" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="LINE COMMENT: #" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT: /* */" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT: [* *]" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="LINE COMMENT: #" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATORS" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIERS" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="DOUBLE QUOTED STRING" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING WITH THREE DOUBLE QUOTES" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="7" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING WITH THREE DOUBLE QUOTES" styleID="8" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORD" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="FILTER" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2" />
             <WordsStyle name="PLUGIN" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type1" />
@@ -170,15 +170,15 @@ Description:
         </LexerType>
         <LexerType name="baanc" desc="BaanC" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="2" fgColor="EBDBB2" bgColor="FCFDDB" fontName="" fontStyle="3" fontSize="">ooooo</WordsStyle>
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="2" fgColor="928374" bgColor="FCFDDB" fontName="" fontStyle="3" fontSize="">ooooo</WordsStyle>
             <WordsStyle name="NUMBER" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="KEYWORDS" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">ooooo</WordsStyle>
-            <WordsStyle name="STRING" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="STRING" styleID="5" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="PREPROCESSOR" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING EOL NC" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" />
+            <WordsStyle name="STRING EOL NC" styleID="9" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" />
             <WordsStyle name="FUNCTIONS" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2">ooooo</WordsStyle>
             <WordsStyle name="FUNCTIONS ABRIDGED" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type1" />
             <WordsStyle name="SUB SECTIONS" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type2" />
@@ -200,7 +200,7 @@ Description:
             <WordsStyle name="ERROR" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="INSTRUCTION WORD" styleID="4" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">ooooo</WordsStyle>
             <WordsStyle name="NUMBER" styleID="3" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
+            <WordsStyle name="STRING" styleID="5" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
             <WordsStyle name="CHARACTER" styleID="6" fgColor="8EC07C" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
             <WordsStyle name="OPERATOR" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="">bool long int char</WordsStyle>
             <WordsStyle name="IDENTIFIER" styleID="8" fgColor="FABD2F" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -213,8 +213,8 @@ Description:
         </LexerType>
         <LexerType name="batch" desc="Batch" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="KEYWORDS" styleID="2" fgColor="FABD2F" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">the_ID the_post have_posts wp_link_pages the_content</WordsStyle>
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="KEYWORDS" styleID="2" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">the_ID the_post have_posts wp_link_pages the_content</WordsStyle>
             <WordsStyle name="LABEL" styleID="3" fgColor="83A598" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="HIDE SYMBOL" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMAND" styleID="5" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
@@ -223,10 +223,10 @@ Description:
         </LexerType>
         <LexerType name="blitzbasic" desc="BlitzBasic" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">the_ID the_post have_posts wp_link_pages the_content</WordsStyle>
             <WordsStyle name="KEYWORD1" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1">alert appendChild arguments array blur checked childNodes className confirm dialogArguments event focus getElementById getElementsByTagName innerHTML keyCode length location null number parentNode push RegExp replace selectNodes selectSingleNode setAttribute split src srcElement test undefined value window</WordsStyle>
-            <WordsStyle name="STRING" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">XmlUtil loadXmlString TopologyXmlTree NotificationArea loadXmlFile debug</WordsStyle>
+            <WordsStyle name="STRING" styleID="4" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">XmlUtil loadXmlString TopologyXmlTree NotificationArea loadXmlFile debug</WordsStyle>
             <WordsStyle name="OPERATOR" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">$_POST $_GET $_SESSION</WordsStyle>
             <WordsStyle name="KEYWORD2" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
@@ -254,8 +254,8 @@ Description:
             <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="cpp" desc="C++" ext="">
             <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="8EC07C" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -274,8 +274,8 @@ Description:
             <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="cs" desc="C#" ext="">
             <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="8EC07C" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -294,8 +294,8 @@ Description:
             <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">param @projectDescription projectDescription @param</WordsStyle>
             <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="caml" desc="Caml" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -311,12 +311,12 @@ Description:
             <WordsStyle name="STRING" styleID="11" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT" styleID="12" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE" styleID="13" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="14" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="14" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="cmake" desc="CMakeFile" ext="cmake">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING D" styleID="2" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING L" styleID="3" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="2" fontSize="" />
             <WordsStyle name="STRING R" styleID="4" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="4" fontSize="" />
@@ -350,7 +350,7 @@ Description:
         </LexerType>
         <LexerType name="csound" desc="Csound" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="INSTR" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -358,7 +358,7 @@ Description:
             <WordsStyle name="OPCODE" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="HEADER STATEMENT" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
             <WordsStyle name="USER KEYWORDS" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
-            <WordsStyle name="COMMENT BLOCK" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT BLOCK" styleID="9" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PARAMETER" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="A-RATE VARIABLE" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="K-RATE VARIABLE" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -386,7 +386,7 @@ Description:
             <WordsStyle name="PREDEFINED CONSTANT" styleID="19" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type2" />
             <WordsStyle name="COMMENT BLOCK" styleID="22" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="VERBOSE REGEX" styleID="23" fgColor="FE8019" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" />
-            <WordsStyle name="VERBOSE REGEX COMMENT" styleID="24" fgColor="FE8019" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="VERBOSE REGEX COMMENT" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="css" desc="CSS" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -419,17 +419,17 @@ Description:
             <WordsStyle name="OPERATOR" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT NESTED" styleID="4" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="16" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="17" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="16" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING B" styleID="18" fgColor="98971A" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING R" styleID="19" fgColor="98971A" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="diff" desc="DIFF" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMAND" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="HEADER" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="POSITION" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -439,10 +439,10 @@ Description:
         <LexerType name="erlang" desc="Erlang" ext="">
             <WordsStyle name="DEFAULT STYLE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="DEFAULT COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="FUNCTION COMMENT" styleID="14" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="MODULE COMMENT" styleID="15" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="DOCUMENTATION HELPER IN COMMENT" styleID="16" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type3" />
-            <WordsStyle name="DOCUMENTATION MACRO IN COMMENT" styleID="17" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" keywordClass="type4">bool long int char</WordsStyle>
+            <WordsStyle name="FUNCTION COMMENT" styleID="14" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="MODULE COMMENT" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOCUMENTATION HELPER IN COMMENT" styleID="16" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type3" />
+            <WordsStyle name="DOCUMENTATION MACRO IN COMMENT" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="3" fontSize="" keywordClass="type4">bool long int char</WordsStyle>
             <WordsStyle name="VARIABLE" styleID="2" fgColor="83A598" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="3" fgColor="D3869B" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="STRING" styleID="5" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -466,12 +466,12 @@ Description:
         </LexerType>
         <LexerType name="escript" desc="ESCRIPT" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="LINE COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="DOC COMMENT" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="LINE COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOC COMMENT" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORD" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1">bool long int char</WordsStyle>
-            <WordsStyle name="DOUBLE QUOTED STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATORS" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIERS" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="BRACES" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -480,8 +480,8 @@ Description:
         </LexerType>
         <LexerType name="forth" desc="Forth" ext="">
             <WordsStyle name="WHITESPACE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="ML COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="ML COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="CONTROL" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="KEYWORDS" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2">bool long int char</WordsStyle>
@@ -489,19 +489,19 @@ Description:
             <WordsStyle name="PREWORD1" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type2" />
             <WordsStyle name="PREWORD2" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type3" />
             <WordsStyle name="NUMBER" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="DOUBLE QUOTED STRING" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type4" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="10" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type4" />
             <WordsStyle name="LOCALE" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="gui4cli" desc="GUI4CLI" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
+            <WordsStyle name="COMMENT LINE" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
             <WordsStyle name="GLOBAL" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">alert appendChild arguments array blur checked childNodes className confirm dialogArguments event focus getElementById getElementsByTagName innerHTML keyCode length location null number parentNode push RegExp replace selectNodes selectSingleNode setAttribute split src srcElement test undefined value window</WordsStyle>
             <WordsStyle name="EVENT" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2">XmlUtil loadXmlString TopologyXmlTree NotificationArea loadXmlFile debug</WordsStyle>
             <WordsStyle name="ATTRIBUTE" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
             <WordsStyle name="CONTROL" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type2" />
             <WordsStyle name="COMMAND" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type3" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
         </LexerType>
         <LexerType name="nfo" desc="Dos Style" ext="">
@@ -601,17 +601,17 @@ Description:
         </LexerType>
         <LexerType name="inno" desc="InnoSetup" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORD" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2" />
             <WordsStyle name="PARAMETER" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type1" />
             <WordsStyle name="SECTION" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1">endfunction endif</WordsStyle>
             <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type2">raise</WordsStyle>
             <WordsStyle name="PREPROCESSOR INLINE" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT PASCAL" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT PASCAL" styleID="7" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORD PASCAL" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type3" />
             <WordsStyle name="KEYWORD USER" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type4" />
-            <WordsStyle name="STRING DOUBLE" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING SINGLE" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING DOUBLE" styleID="10" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING SINGLE" styleID="11" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="ihex" desc="Intel HEX" ext="">
@@ -648,10 +648,10 @@ Description:
             <WordsStyle name="REGEX" styleID="14" fgColor="FE8019" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="javascript" desc="JavaScript (embedded)" ext="">
             <WordsStyle name="DEFAULT" styleID="41" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -664,7 +664,7 @@ Description:
             <WordsStyle name="REGEX" styleID="52" fgColor="8EC07C" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">try catch throw exit</WordsStyle>
             <WordsStyle name="COMMENT" styleID="42" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">mkdir</WordsStyle>
             <WordsStyle name="COMMENTLINE" styleID="43" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENTDOC" styleID="44" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENTDOC" styleID="44" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="javascript.js" desc="JavaScript" ext="">
             <WordsStyle name="DEFAULT" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -703,9 +703,9 @@ Description:
         </LexerType>
         <LexerType name="kix" desc="KiXtart" ext="">
             <WordsStyle name="DEFAULT" styleID="31" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING2" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="2" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING2" styleID="3" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="VAR" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">True False</WordsStyle>
             <WordsStyle name="MACRO" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2">bool long int char</WordsStyle>
@@ -731,10 +731,10 @@ Description:
             <WordsStyle name="COMMAND" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="TAG OPENING" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="MATH INLINE" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="4" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="TAG CLOSING" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="">bool long int char</WordsStyle>
             <WordsStyle name="MATH BLOCK" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
-            <WordsStyle name="COMMENT BLOCK" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT BLOCK" styleID="7" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="VERBATIM SEGMENT" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="SHORT COMMAND" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="SPECIAL CHAR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -745,7 +745,7 @@ Description:
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="LITERALSTRING" styleID="8" fgColor="98971A" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
@@ -781,7 +781,7 @@ Description:
         </LexerType>
         <LexerType name="mmixal" desc="MMIXAL" ext="">
             <WordsStyle name="DIVSION OF LEADING WHITESPACE IN LINE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="LABEL" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPCODE" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="DIVISION BETWEEN LABEL AND OPCODE" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -792,19 +792,19 @@ Description:
             <WordsStyle name="NUMBER" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="REFERENCE (TO A LABEL)" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHAR" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="12" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="REGISTER" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
             <WordsStyle name="HEXADECIMAL NUMBER" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="SYMBOL" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
-            <WordsStyle name="COMMENT OTHERWISE" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT OTHERWISE" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="nsis" desc="NSIS" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENTLINE" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING DOUBLE QUOTE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">closeapplications</WordsStyle>
-            <WordsStyle name="STRING LEFT QUOTE" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING RIGHT QUOTE" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
+            <WordsStyle name="COMMENTLINE" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING DOUBLE QUOTE" styleID="2" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">closeapplications</WordsStyle>
+            <WordsStyle name="STRING LEFT QUOTE" styleID="3" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING RIGHT QUOTE" styleID="4" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
             <WordsStyle name="FUNCTION" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1">True False</WordsStyle>
             <WordsStyle name="VARIABLE" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2">bool long int char</WordsStyle>
             <WordsStyle name="LABEL" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
@@ -813,12 +813,12 @@ Description:
             <WordsStyle name="SUBSECTION" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="IF DEFINE" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="MACRO" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="STRING VAR" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING VAR" styleID="13" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="SECTION GROUP" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="PAGE EX" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="FUNCTION DEFINITIONS" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="18" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="nim" desc="Nim" ext="">
             <WordsStyle name="WHITE SPACE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -840,26 +840,26 @@ Description:
         </LexerType>
         <LexerType name="nncrontab" desc="extended crontab" ext="">
             <WordsStyle name="WHITESPACE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="TASK START/END" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="SECTION KEYWORDS" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="KEYWORDS" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2">if else for while</WordsStyle>
             <WordsStyle name="MODIFICATORS" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="2" fontSize="" keywordClass="type1">if else for while</WordsStyle>
             <WordsStyle name="ASTERISK" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="">bool long int char</WordsStyle>
             <WordsStyle name="NUMBER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="DOUBLE QUOTED STRING" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DOUBLE QUOTED STRING" styleID="8" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="ENVIRONMENT VARIABLE" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="oscript" desc="OScript" ext="">
             <WordsStyle name="DEFAULT TEXT STYLE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="SINGLE-LINE COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="MULTI-LINE COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="SINGLE-LINE COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="MULTI-LINE COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="#IFDEF DOC AND #ENDIF" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">true false TRUE FALSE False True</WordsStyle>
             <WordsStyle name="PREPROCESSOR DIRECTIVE" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
             <WordsStyle name="NUMBER" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
-            <WordsStyle name="STRING SINGLE QUOTES" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
-            <WordsStyle name="STRING DOUBLE QUOTES" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING SINGLE QUOTES" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
+            <WordsStyle name="STRING DOUBLE QUOTES" styleID="7" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CONSTANT LITERAL" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
             <WordsStyle name="IDENTIFIER" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="SERVER-GLOBAL VARIABLE (PREFIXED BY $)" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -887,17 +887,17 @@ Description:
             <WordsStyle name="REGEX" styleID="14" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="pascal" desc="Pascal" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT LINE" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="4" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="4" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="83A598" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
             <WordsStyle name="PREPROCESSOR2" styleID="6" fgColor="FABD2F" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">bool long int char</WordsStyle>
             <WordsStyle name="NUMBER" styleID="7" fgColor="D3869B" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -946,8 +946,8 @@ Description:
         </LexerType>
         <LexerType name="postscript" desc="Postscript" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="DSC COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="DSC COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="DSC VALUE" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="Name" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -958,14 +958,14 @@ Description:
             <WordsStyle name="PAREN DICT" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="PAREN PROC" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="TEXT" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="HEX STRING" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="BASE85 STRING" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="HEX STRING" styleID="13" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="BASE85 STRING" styleID="14" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="BAD STRING CHAR" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
         </LexerType>
         <LexerType name="powershell" desc="PowerShell" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="2" fgColor="FE8019" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="2" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHARACTER" styleID="3" fgColor="83A598" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="D3869B" bgColor="3C3836" fontName="" fontStyle="0" fontSize="">if else for while</WordsStyle>
             <WordsStyle name="VARIABLE" styleID="5" fgColor="FABD2F" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
@@ -976,11 +976,11 @@ Description:
             <WordsStyle name="COMMENT STREAM" styleID="13" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="HERE STRING" styleID="14" fgColor="98971A" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="HERE CHARACTER" styleID="15" fgColor="458588" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="16" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type4" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="16" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="type4" />
         </LexerType>
         <LexerType name="props" desc="Properties file" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="SECTION" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="ASSIGNMENT" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="DEFVAL" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -988,10 +988,10 @@ Description:
         </LexerType>
         <LexerType name="purebasic" desc="PureBasic" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORD1" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1" />
-            <WordsStyle name="STRING" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="4" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORD2" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
@@ -1026,13 +1026,13 @@ Description:
         </LexerType>
         <LexerType name="r" desc="R" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="INSTRUCTION WORD" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="BASE WORD" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
             <WordsStyle name="KEYWORD" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
             <WordsStyle name="NUMBER" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING2" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING2" styleID="7" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="INFIX" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1040,13 +1040,13 @@ Description:
         <LexerType name="rebol" desc="REBOL" ext="">
             <WordsStyle name="DEFAULT" styleID="32" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="ANY OTHER TEXT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="LINE COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="BLOCK COMMENT" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="LINE COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="BLOCK COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PREFACE" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="OPERATORS" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="CHARACTERS" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING WITH QUOTES" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING WITH BRACES" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING WITH QUOTES" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING WITH BRACES" styleID="7" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PAIR ( 800X600 )" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="TUPLE ( 127.0.0.1 )" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1071,16 +1071,16 @@ Description:
         <LexerType name="registry" desc="registry" ext="">
             <WordsStyle name="DEFAULT STYLE" styleID="32" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="VALUE NAME" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="3" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="HEX DIGIT" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="VALUE TYPE" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="ADDED KEY" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="REMOVED KEY" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="ESCAPED CHARACTERS IN STRINGS" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="GUID IN KEY PATH" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="GUID IN STRING" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="GUID IN STRING" styleID="10" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PARAMETER" styleID="11" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATORS" styleID="12" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
         </LexerType>
@@ -1090,19 +1090,19 @@ Description:
             <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="TYPE WORD" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHARACTER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="VERBATIM" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="REGEX" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="ruby" desc="Ruby" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1132,8 +1132,8 @@ Description:
             <WordsStyle name="WHITESPACE" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="BLOCK COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="LINE COMMENT" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="BLOCK DOC COMMENT" styleID="3" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="LINE DOC COMMENT" styleID="4" fgColor="A89984" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="BLOCK DOC COMMENT" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="LINE DOC COMMENT" styleID="4" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="5" fgColor="D3869B" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="KEYWORDS 1" styleID="6" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="KEYWORDS 2" styleID="7" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2" />
@@ -1169,9 +1169,9 @@ Description:
         </LexerType>
         <LexerType name="smalltalk" desc="Smalltalk" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="1" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="SYMBOL" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="BINARY" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="BOOL" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1195,19 +1195,19 @@ Description:
             <WordsStyle name="NUMBER" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATORS (DELIMITERS)" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="VALUE" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="8" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="sql" desc="SQL" ext="">
-            <WordsStyle name="KEYWORD" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
+            <WordsStyle name="KEYWORD" styleID="5" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="USER1" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre2" />
-            <WordsStyle name="KEYWORD2" styleID="19" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type3" />
-            <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING2" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="KEYWORD2" styleID="19" fgColor="FB4934" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
+            <WordsStyle name="NUMBER" styleID="4" fgColor="D3869B" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING2" styleID="7" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="Q OPERATOR" styleID="24" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="srec" desc="S-Record" ext="">
@@ -1237,19 +1237,19 @@ Description:
             <WordsStyle name="INSTRUCTION WORD" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
             <WordsStyle name="TYPE WORD" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHARACTER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="VERBATIM" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="REGEX" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE DOC" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="COMMENT DOC KEYWORD ERROR" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT" styleID="23" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="PREPROCESSOR COMMENT DOC" styleID="24" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="tcl" desc="TCL" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1264,10 +1264,10 @@ Description:
             <WordsStyle name="IDENTIFIER" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="WORD IN QUOTE" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="IN QUOTE" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT BOX" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
-            <WordsStyle name="BLOCK COMMENT" styleID="18" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT BOX" styleID="17" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
+            <WordsStyle name="BLOCK COMMENT" styleID="18" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="tehex" desc="Tektronix extended HEX" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1321,17 +1321,17 @@ Description:
             <WordsStyle name="CODE" styleID="19" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CODE2" styleID="20" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CODEBLOCK" styleID="21" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="22" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="22" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPTION" styleID="23" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PREPROC" styleID="24" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="POSTPROC" styleID="25" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="vb" desc="VB / VBS" ext="">
             <WordsStyle name="DEFAULT" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="WORD" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1" />
-            <WordsStyle name="STRING" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="4" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PREPROCESSOR" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="DATE" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1341,10 +1341,10 @@ Description:
             <WordsStyle name="MAJOR" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre1" />
             <WordsStyle name="MINOR" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="instre2" />
             <WordsStyle name="DIRECTIVE" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type1" />
-            <WordsStyle name="COMMENT BLOCK" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT KEY" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type2" />
-            <WordsStyle name="COMMENT KEY ERROR" styleID="7" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT BLOCK" styleID="4" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="5" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT KEY" styleID="6" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" keywordClass="type2" />
+            <WordsStyle name="COMMENT KEY ERROR" styleID="7" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="VARIABLE" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="ANONYMOUS" styleID="10" fgColor="A0A0C0" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1353,13 +1353,13 @@ Description:
             <WordsStyle name="CHARACTER" styleID="13" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHARACTER TOO MANY" styleID="14" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="CHARACTER ESCAPE ERROR" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="16" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING ESCAPE" styleID="17" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING ESCAPE ERROR" styleID="18" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING EOL OPEN" styleID="19" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING VERBATIM" styleID="20" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING VERBATIM SPECIAL" styleID="21" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING VERBATIM EOL" styleID="22" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="16" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING ESCAPE" styleID="17" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING ESCAPE ERROR" styleID="18" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING EOL OPEN" styleID="19" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING VERBATIM" styleID="20" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING VERBATIM SPECIAL" styleID="21" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING VERBATIM EOL" styleID="22" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="verilog" desc="Verilog" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
@@ -1370,19 +1370,19 @@ Description:
             <WordsStyle name="OPERATOR" styleID="10" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="NUMBER" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="PREPROCESSOR" styleID="9" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE BANG" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="6" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE BANG" styleID="3" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="USER" styleID="19" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
         </LexerType>
         <LexerType name="vhdl" desc="VHDL" ext="">
             <WordsStyle name="DEFAULT" styleID="0" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT" styleID="1" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LIne" styleID="2" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="COMMENT LINE BANG" styleID="15" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT" styleID="1" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LIne" styleID="2" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="COMMENT LINE BANG" styleID="15" fgColor="928374" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="NUMBER" styleID="3" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
-            <WordsStyle name="STRING" styleID="4" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
+            <WordsStyle name="STRING" styleID="4" fgColor="B8BB26" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="OPERATOR" styleID="5" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" />
             <WordsStyle name="IDENTIFIER" styleID="6" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="0" fontSize="" />
             <WordsStyle name="INSTRUCTION" styleID="8" fgColor="EBDBB2" bgColor="3C3836" fontName="" fontStyle="1" fontSize="" keywordClass="instre1" />
